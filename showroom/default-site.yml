@@ -3,7 +3,7 @@ site:
   start_page: sovereign-ai-501::index.adoc
 content:
   sources:
-    - url: /showroom/repo
+    - url: .
       branches: HEAD
       start_path: showroom/content
 ui:
