@@ -3,9 +3,9 @@ site:
   start_page: sovereign-ai-501::index.adoc
 content:
   sources:
-    - url: .
+    - url: ..
       branches: HEAD
-      start_path: content
+      start_path: showroom/content
 ui:
   bundle:
     url: https://github.com/rhpds/rhdp_showroom_theme/releases/download/v2.0.3/ui-bundle.zip
